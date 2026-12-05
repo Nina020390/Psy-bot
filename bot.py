@@ -10,7 +10,6 @@ except ImportError:
 TELEGRAM_TOKEN = os.environ.get("TELEGRAM_TOKEN")
 API_KEY = os.environ.get("API_KEY")
 BASE_URL = "https://proxyapi.ru"
-
 if not TELEGRAM_TOKEN or not API_KEY:
     raise ValueError("Ошибка: не заданы TELEGRAM_TOKEN или API_KEY в переменных окружения!")
 
