@@ -9,7 +9,7 @@ try:
 except ImportError:
     from duckduckgo_search import DDGS
 
-TELEGRAM_TOKEN = os.environ.get("TELEGRAM_TOKEN")
+BASE_URL = "https://api.proxyapi.ru/openai/v1"
 API_KEY = os.environ.get("API_KEY")
 BASE_URL = "https://proxyapi.ru"
 
